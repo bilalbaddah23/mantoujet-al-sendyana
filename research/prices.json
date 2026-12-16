@@ -1,0 +1,36 @@
+{
+  "brand": "Mantoujet Al Sendyana",
+  "products": [
+    {
+      "title": "Mulberry Jam (Jar) \u2013 Mantoujet Al Sendyana",
+      "url": "https://madebynaturelb.com/shop/mulberry-jam-jar-mntajat-al-sendyana/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Mulberry-Jam-Jar-Mantoujet-Al-Sendyana-scaled.jpeg",
+      "price": "9.00",
+      "file": "mulberry-jam-jar-mntajat-al-sendyana.jpeg"
+    },
+    {
+      "title": "Apricot Jam (Jar) \u2013 Mantoujet Al Sendyana",
+      "url": "https://madebynaturelb.com/shop/aprioct-jam-jar-mntajat-al-sendyana/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Apricot-Jam-Jar-Mantoujet-Al-Sendyana-scaled.jpeg",
+      "price": "8.00",
+      "file": "aprioct-jam-jar-mntajat-al-sendyana.jpeg"
+    },
+    {
+      "title": "Tomato Paste (Jar) \u2013 Mantoujet Al Sendyana",
+      "url": "https://madebynaturelb.com/shop/tomato-paste-jar-mntajat-al-sendyana/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Tomato-Paste-Jar-Mantoujet-Al-Sendyana-scaled.jpeg",
+      "price": "13.00",
+      "file": "tomato-paste-jar-mntajat-al-sendyana.jpeg"
+    },
+    {
+      "title": "Kechek (Jar) \u2013 Mantoujet Al Sendyana",
+      "url": "https://madebynaturelb.com/shop/kechk-jar-mntajat-al-sendyana/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Kechek-Jar-Mantoujet-Al-Sendyana-scaled.jpeg",
+      "price": "10.00",
+      "file": "kechk-jar-mntajat-al-sendyana.jpeg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=mntajat-al-sendyana"
+}
