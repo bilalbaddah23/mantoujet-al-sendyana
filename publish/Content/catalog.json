@@ -1,36 +1,88 @@
 {
   "brand": "Mantoujet Al Sendyana",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=mntajat-al-sendyana",
+  "category": "Lebanese pantry",
+  "tagline": "From orchard to jar",
+  "intro": "Make room for mulberry and apricot jams beside the everyday staples of tomato paste and kechek.",
+  "about": "Mantoujet Al Sendyana offers jams and pantry, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/mulberry-jam-jar-mntajat-al-sendyana.jpeg",
+  "story": "/images/aprioct-jam-jar-mntajat-al-sendyana.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Mulberry Jam (Jar) \u2013 Mantoujet Al Sendyana",
-      "url": "https://madebynaturelb.com/shop/mulberry-jam-jar-mntajat-al-sendyana/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Mulberry-Jam-Jar-Mantoujet-Al-Sendyana-scaled.jpeg",
-      "price": "9.00",
-      "file": "mulberry-jam-jar-mntajat-al-sendyana.jpeg"
+      "id": "mulberry-jam-jar",
+      "name": "Mulberry Jam (Jar)",
+      "collection": "Jams",
+      "audience": "Discover",
+      "family": "",
+      "description": "Mulberry Jam (Jar), from Mantoujet Al Sendyana. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 9.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/mulberry-jam-jar-mntajat-al-sendyana.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/mulberry-jam-jar-mntajat-al-sendyana/"
     },
     {
-      "title": "Apricot Jam (Jar) \u2013 Mantoujet Al Sendyana",
-      "url": "https://madebynaturelb.com/shop/aprioct-jam-jar-mntajat-al-sendyana/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Apricot-Jam-Jar-Mantoujet-Al-Sendyana-scaled.jpeg",
-      "price": "8.00",
-      "file": "aprioct-jam-jar-mntajat-al-sendyana.jpeg"
+      "id": "apricot-jam-jar",
+      "name": "Apricot Jam (Jar)",
+      "collection": "Jams",
+      "audience": "Discover",
+      "family": "",
+      "description": "Apricot Jam (Jar), from Mantoujet Al Sendyana. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 8.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/aprioct-jam-jar-mntajat-al-sendyana.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/aprioct-jam-jar-mntajat-al-sendyana/"
     },
     {
-      "title": "Tomato Paste (Jar) \u2013 Mantoujet Al Sendyana",
-      "url": "https://madebynaturelb.com/shop/tomato-paste-jar-mntajat-al-sendyana/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Tomato-Paste-Jar-Mantoujet-Al-Sendyana-scaled.jpeg",
-      "price": "13.00",
-      "file": "tomato-paste-jar-mntajat-al-sendyana.jpeg"
+      "id": "tomato-paste-jar",
+      "name": "Tomato Paste (Jar)",
+      "collection": "Pantry",
+      "audience": "Discover",
+      "family": "",
+      "description": "Tomato Paste (Jar), from Mantoujet Al Sendyana. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 13.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/tomato-paste-jar-mntajat-al-sendyana.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/tomato-paste-jar-mntajat-al-sendyana/"
     },
     {
-      "title": "Kechek (Jar) \u2013 Mantoujet Al Sendyana",
-      "url": "https://madebynaturelb.com/shop/kechk-jar-mntajat-al-sendyana/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Kechek-Jar-Mantoujet-Al-Sendyana-scaled.jpeg",
-      "price": "10.00",
-      "file": "kechk-jar-mntajat-al-sendyana.jpeg"
+      "id": "kechek-jar",
+      "name": "Kechek (Jar)",
+      "collection": "Pantry",
+      "audience": "Discover",
+      "family": "",
+      "description": "Kechek (Jar), from Mantoujet Al Sendyana. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 10.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/kechk-jar-mntajat-al-sendyana.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/kechk-jar-mntajat-al-sendyana/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=mntajat-al-sendyana"
+  "services": [],
+  "branches": []
 }
